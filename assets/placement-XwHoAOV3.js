@@ -1,0 +1,1 @@
+import{J as e,L as t,gt as n}from"./three-D25dFel1.js";function r(r){let[i,a,o,s]=r.rotation;return new t().compose(new n(...r.position),new e(-i,-a,-o,s).normalize(),new n(1,1,1))}function i(e){return new t().makeRotationX(-Math.PI/2).multiply(r(e))}export{i as n,r as t};
